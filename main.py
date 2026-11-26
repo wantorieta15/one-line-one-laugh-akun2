@@ -1,14 +1,19 @@
 """One Line, One Laugh -- Make Fun entry (Akun 2, @wantorieta15).
 
-Reviser rewrite from scratch: the builder's plants line was replaced.
-The judge brief rewards, in order: a real joke with a turn, freshness
-(a joke the reader has not seen a hundred times), one short line, plain
-words, landing on a single read. "My plants died" is one of the most
-overused joke premises anywhere; the replacement below keeps the winning
-shape -- first-person voice, one concrete scene, punchline landing in
-the final words -- with a fresher reversal: the bank flags responsible
-behaviour as suspicious. It is also distinct from the Akun 1 entry
-about organizing photos into folders.
+Rebuild v2 from scratch. The v1 bank-app line (104 ch, R1 #980/1.193,
+skor 412.402) failed on the judge brief: a familiar premise with no
+scene, a second sentence that explains the joke itself (penalised by
+judge criterion #2), a punchline stranded mid-line, and a narrator who
+behaves "correctly" -- no self-own. Akun 1's parallel-park line (#581)
+proved detail alone is not enough; what decides is the snap at the end.
+
+The new line keeps the winning shape -- first-person voice, one
+concrete scene, punchline landing in the final words -- with a total
+premise change: a smartwatch praises a "great workout" that was only
+forty minutes of hunting for the TV remote. The laugh comes from the
+turn itself (praise vs. couch-bound reality), not from explaining it,
+and the narrator is the butt of the joke. Fresh wording, plain words,
+one read, no meme, no bank/Wi-Fi/meal-prep premise.
 
 Writes the single funny line (1-140 chars) to /output/entry.txt.
 """
@@ -17,12 +22,12 @@ import hashlib
 import os
 
 LINE = (
-    "My bank app flagged my account for unusual activity. "
-    "It was just me buying groceries instead of takeout."
+    "My smartwatch congratulated me on a great workout. "
+    "I was just looking for the TV remote for forty minutes."
 )
 
 EXPECTED_SHA256 = (
-    "9b5a098ac9b11dba4d7b0c6678156015c383a5cc7193132e50178ed47297c5ab"
+    "8c7ea2e34e920dbf23215fc0c37020fda4e748eae660ae85d0b88c2fb32ca258"
 )
 
 
